@@ -4,7 +4,14 @@
 </p>
 
 <p align="center">
-  Étudiante à 42 Lyon, architecte en technologie du numérique, à la recherche d'une mission en <b>Stage Data Engineer / Data Scientist / Data Analyst</b>.
+  Développeuse <b>full-stack .NET / Angular</b>, formée à 42 Lyon et ancienne professeure des écoles.<br>Disponible en <b>CDI ou CDD dès le 8 février 2027</b>.
+</p>
+
+<p align="center">
+  <a href="https://mlssl.github.io">
+    <img src="https://img.shields.io/badge/Voir%20mon%20portfolio%20interactif-mlssl.github.io-3d6bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Voir mon portfolio interactif" />
+  </a>
+  <br><sub>Démos jouables de mes projets 42 directement dans le navigateur</sub>
 </p>
 
 <p align="center">
@@ -17,38 +24,38 @@
 
 *Sélectionne un quadrant pour inspecter la base de code.*
 
-*   [**🛰️ Transcendence**](https://github.com/mlssl/transcendenceRappeltout)
-    *   Application full-stack avec SvelteKit. Utilisation de Typescript, PostgreSQL, ORM Primsa, Tailwind CSS et Vitest. Contribution personnelle : système complet d'authentification (création de compte, connexion avec email, connexion avec Google, mot de passe oublié et 2FA) + mise en place d'un chat avec des websockets. (`SvelteKit`, `Authentification`, `Websockets`).
+*   **🛰️ Transcendence** — *projet d'équipe, code présenté en entretien*
+    *   Application full-stack avec SvelteKit. Utilisation de Typescript, PostgreSQL, ORM Prisma, Tailwind CSS et Vitest. Contribution personnelle : système complet d'authentification (création de compte, connexion avec email, connexion avec Google, mot de passe oublié et 2FA) + mise en place d'un chat avec des websockets. (`SvelteKit`, `Authentification`, `Websockets`).
   
 *   [**🛰️ Inception**](https://github.com/mlssl/inception)
     *   Architecture et déploiement d'une infrastructure sécurisée et isolée via des conteneurs interconnectés (`Docker Compose`, `Nginx`, `MariaDB`, `WordPress`).
   
-*   [**📡 Webserv**](https://github.com/mlssl/webserv) — *HTTP Server*
+*   [**📡 Webserv**](https://github.com/mlssl/webserv) — *HTTP Server* · [▶ Tester en ligne](https://mlssl.github.io/#p-webserv)
     *   Serveur HTTP asynchrone performant capable de gérer des flux de données en temps réel (`C++`, `Sockets`, Multiplexage `Poll`).
 
-*   [**📡 cub3D**](https://github.com/mlssl/cub3d) — *Base jeu vidéo*
+*   [**📡 cub3D**](https://github.com/mlssl/cub3d) — *Base jeu vidéo* · [▶ Tester en ligne](https://mlssl.github.io/#p-cub3d)
     *   Création d'une map avec la technique de `raycasting` en `C` grâce à l'implémentation de formules mathématiques.
 
 *   [**🧬 CPP Modules (00 to 09)**](https://github.com/mlssl/cpp09) — *Object-Oriented Programming & Algos*
     *   Série de projets validant la rigueur de la POO et l'analyse algorithmique avancée (ex: implémentation du "Merge-Insertion Sort" de Ford-Johnson et manipulation intensive de conteneurs complexes comme `std::vector`, `std::deque`, `std::list`).
 
-*   [**🐚 Minishell**](https://github.com/mlssl/minishell) — *Your own Bash*
+*   [**🐚 Minishell**](https://github.com/mlssl/minishell) — *Your own Bash* · [▶ Tester en ligne](https://mlssl.github.io/#p-minishell)
     *   Recodage complet d'un shell d'exécution avec gestion des processus (`fork`), des redirections (`dup2`), des `pipes` et des variables d'environnement.
       
-*   [**🧠 Philosophers**](https://github.com/mlssl/philosophers) — *The Dining Philosophers Problem*
+*   [**🧠 Philosophers**](https://github.com/mlssl/philosophers) — *The Dining Philosophers Problem* · [▶ Tester en ligne](https://mlssl.github.io/#p-philo)
     *   Introduction au multi-threading et à l'asynchronisme. Résolution des problèmes d'accès concurrents aux ressources via l'utilisation de `mutexes` et de threads.
 
 *   [**libft**](https://github.com/mlssl/libft) (Recodage de la bibliothèque C standard)
 
-*   [**get_next_line**](https://github.com/mlssl/Get-Next-Line) (Lecture optimisée par buffers de flux de données depuis un descripteur de fichier)
+*   [**get_next_line**](https://github.com/mlssl/Get-Next-Line) (Lecture optimisée par buffers de flux de données depuis un descripteur de fichier) · [▶ Tester en ligne](https://mlssl.github.io/#p-Get-Next-Line)
 
-*   [**push_swap**](https://github.com/mlssl/push_swap) (Tri de données optimisé sur deux piles avec un set d'instructions limité).
+*   [**push_swap**](https://github.com/mlssl/push_swap) (Tri de données optimisé sur deux piles avec un set d'instructions limité) · [▶ Tester en ligne](https://mlssl.github.io/#p-push_swap)
 
-*   [**FdF**](https://github.com/mlssl/FdF) (Moteur de rendu de fil de fer et projections 3D isométriques) • [**cub3D**](https://github.com/mlssl/cub3D) (Moteur graphique 3D à la première personne en Raycasting utilisant les principes trigonométriques).
+*   [**FdF**](https://github.com/mlssl/FdF) (Moteur de rendu de fil de fer et projections 3D isométriques) · [▶ Tester en ligne](https://mlssl.github.io/#p-fdf)
 
 
-*   **📡 Communication & Pédagogie :** Ancienne professeure des écoles, experte pour vulgariser des systèmes complexes ou former des équipes[cite: 1].
-*   **👩‍🚀 Leadership :** Marraine à l'école 42 Lyon, fondatrice d'un club informatique dans le milieu scolaire[cite: 1].
+*   **📡 Communication & Pédagogie :** Ancienne professeure des écoles, experte pour vulgariser des systèmes complexes ou former des équipes.
+*   **👩‍🚀 Leadership :** Marraine à l'école 42 Lyon, fondatrice d'un club informatique dans le milieu scolaire.
 
 ---
 
